@@ -1,25 +1,25 @@
 {
- "key": "51843054",
+ "key": "39902e56",
  "stars": 0,
- "contributions": 2203,
- "repos": 17,
+ "contributions": 2204,
+ "repos": 18,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   2373397
+   7628041
+  ],
+  [
+   "JavaScript",
+   2234838
   ],
   [
    "CSS",
-   551747
+   572929
   ],
   [
    "Python",
    91268
-  ],
-  [
-   "JavaScript",
-   77734
   ],
   [
    "MDX",
@@ -30,8 +30,8 @@
    22762
   ],
   [
-   "HTML",
-   707
+   "PLpgSQL",
+   19272
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 2,
     "today": true
    },
@@ -136,13 +136,13 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 25
  },
  "pins": [
   {
-   "name": "rnnve",
-   "url": "https://github.com/rnnve/rnnve",
+   "name": "tsundereyuki",
+   "url": "https://github.com/tsundereyuki/tsundereyuki",
    "text": "Readme Profile and picture asssets store",
    "fork": false,
    "stars": 0,
@@ -151,7 +151,7 @@
   },
   {
    "name": "dots",
-   "url": "https://github.com/rnnve/dots",
+   "url": "https://github.com/tsundereyuki/dots",
    "text": "Dotfiles backup for my Arch System",
    "fork": false,
    "stars": 0,
@@ -160,7 +160,7 @@
   },
   {
    "name": "jp-trainer",
-   "url": "https://github.com/rnnve/jp-trainer",
+   "url": "https://github.com/tsundereyuki/jp-trainer",
    "text": "A Web Application to help training Japanese",
    "fork": false,
    "stars": 0,
@@ -169,7 +169,7 @@
   },
   {
    "name": "web",
-   "url": "https://github.com/rnnve/web",
+   "url": "https://github.com/tsundereyuki/web",
    "text": "My personal website.",
    "fork": false,
    "stars": 0,
@@ -179,8 +179,17 @@
  ],
  "all": [
   {
+   "name": "mailflare",
+   "url": "https://github.com/tsundereyuki/mailflare",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "anisette-v3-server",
-   "url": "https://github.com/rnnve/anisette-v3-server",
+   "url": "https://github.com/tsundereyuki/anisette-v3-server",
    "text": "sidestore's anisette-v3 compatible server",
    "fork": true,
    "stars": 0,
@@ -189,7 +198,7 @@
   },
   {
    "name": "jp-trainer",
-   "url": "https://github.com/rnnve/jp-trainer",
+   "url": "https://github.com/tsundereyuki/jp-trainer",
    "text": "A Web Application to help training Japanese",
    "fork": false,
    "stars": 0,
@@ -198,7 +207,7 @@
   },
   {
    "name": "learning-app",
-   "url": "https://github.com/rnnve/learning-app",
+   "url": "https://github.com/tsundereyuki/learning-app",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -207,7 +216,7 @@
   },
   {
    "name": "web",
-   "url": "https://github.com/rnnve/web",
+   "url": "https://github.com/tsundereyuki/web",
    "text": "My personal website.",
    "fork": false,
    "stars": 0,
@@ -216,7 +225,7 @@
   },
   {
    "name": "skills-mcp",
-   "url": "https://github.com/rnnve/skills-mcp",
+   "url": "https://github.com/tsundereyuki/skills-mcp",
    "text": "Modular MCP skill host. First skill: Project SEKAI",
    "fork": false,
    "stars": 0,
@@ -225,7 +234,7 @@
   },
   {
    "name": "hyprdots",
-   "url": "https://github.com/rnnve/hyprdots",
+   "url": "https://github.com/tsundereyuki/hyprdots",
    "text": "My unfinished hyprland dots, and it ain't finishing.",
    "fork": false,
    "stars": 0,
@@ -234,7 +243,7 @@
   },
   {
    "name": "spotify-widget.self",
-   "url": "https://github.com/rnnve/spotify-widget.self",
+   "url": "https://github.com/tsundereyuki/spotify-widget.self",
    "text": "An OBS-ready widget that displays your currently playing Spotify track.  Ofcourse vibecoded because no time lol",
    "fork": false,
    "stars": 0,
@@ -243,7 +252,7 @@
   },
   {
    "name": "spotify-obs-widget",
-   "url": "https://github.com/rnnve/spotify-obs-widget",
+   "url": "https://github.com/tsundereyuki/spotify-obs-widget",
    "text": "",
    "fork": true,
    "stars": 0,
@@ -252,7 +261,7 @@
   },
   {
    "name": "prskutils-discord.py",
-   "url": "https://github.com/rnnve/prskutils-discord.py",
+   "url": "https://github.com/tsundereyuki/prskutils-discord.py",
    "text": "A simple bot for TTS, Project Sekai chart/info viewer",
    "fork": false,
    "stars": 0,
@@ -261,7 +270,7 @@
   },
   {
    "name": "docs",
-   "url": "https://github.com/rnnve/docs",
+   "url": "https://github.com/tsundereyuki/docs",
    "text": "",
    "fork": false,
    "stars": 0,
@@ -270,7 +279,7 @@
   },
   {
    "name": "api",
-   "url": "https://github.com/rnnve/api",
+   "url": "https://github.com/tsundereyuki/api",
    "text": "My personal API repo",
    "fork": false,
    "stars": 0,
@@ -279,7 +288,7 @@
   },
   {
    "name": "dots",
-   "url": "https://github.com/rnnve/dots",
+   "url": "https://github.com/tsundereyuki/dots",
    "text": "Dotfiles backup for my Arch System",
    "fork": false,
    "stars": 0,
@@ -288,7 +297,7 @@
   },
   {
    "name": "builders",
-   "url": "https://github.com/rnnve/builders",
+   "url": "https://github.com/tsundereyuki/builders",
    "text": "Automatically build AUR (Arch User Repositories) packages and Custom Server for Pacman",
    "fork": false,
    "stars": 0,
@@ -297,7 +306,7 @@
   },
   {
    "name": "dcutils",
-   "url": "https://github.com/rnnve/dcutils",
+   "url": "https://github.com/tsundereyuki/dcutils",
    "text": "My Utilities Discord User-app bot",
    "fork": false,
    "stars": 0,
@@ -306,7 +315,7 @@
   },
   {
    "name": "aurutil",
-   "url": "https://github.com/rnnve/aurutil",
+   "url": "https://github.com/tsundereyuki/aurutil",
    "text": "a simple bash script Using archlinux's aur github mirror instead of aur.archlinux.org. when aur is down",
    "fork": false,
    "stars": 0,
@@ -314,8 +323,8 @@
    "topics": []
   },
   {
-   "name": "rnnve",
-   "url": "https://github.com/rnnve/rnnve",
+   "name": "tsundereyuki",
+   "url": "https://github.com/tsundereyuki/tsundereyuki",
    "text": "Readme Profile and picture asssets store",
    "fork": false,
    "stars": 0,
@@ -324,7 +333,7 @@
   },
   {
    "name": "self-intro-fm",
-   "url": "https://github.com/rnnve/self-intro-fm",
+   "url": "https://github.com/tsundereyuki/self-intro-fm",
    "text": "",
    "fork": false,
    "stars": 0,
