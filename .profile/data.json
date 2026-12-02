@@ -1,25 +1,25 @@
 {
- "key": "71f76a4a",
+ "key": "51843054",
  "stars": 0,
- "contributions": 2204,
- "repos": 18,
+ "contributions": 2203,
+ "repos": 17,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   7627918
-  ],
-  [
-   "JavaScript",
-   2234838
+   2373397
   ],
   [
    "CSS",
-   572929
+   551747
   ],
   [
    "Python",
    91268
+  ],
+  [
+   "JavaScript",
+   77734
   ],
   [
    "MDX",
@@ -30,8 +30,8 @@
    22762
   ],
   [
-   "PLpgSQL",
-   19272
+   "HTML",
+   707
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 29,
     "today": false
    },
@@ -121,18 +121,22 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 25
  },
  "pins": [
@@ -174,15 +178,6 @@
   }
  ],
  "all": [
-  {
-   "name": "mailflare",
-   "url": "https://github.com/rnnve/mailflare",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
   {
    "name": "anisette-v3-server",
    "url": "https://github.com/rnnve/anisette-v3-server",
