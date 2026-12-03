@@ -1,13 +1,13 @@
 {
- "key": "9a811ad9",
+ "key": "60387838",
  "stars": 0,
- "contributions": 2204,
+ "contributions": 2213,
  "repos": 18,
  "followers": 2,
  "languages": [
   [
    "TypeScript",
-   7628041
+   7583773
   ],
   [
    "JavaScript",
@@ -15,7 +15,7 @@
   ],
   [
    "CSS",
-   572929
+   574005
   ],
   [
    "Python",
@@ -23,7 +23,7 @@
   ],
   [
    "MDX",
-   25201
+   24785
   ],
   [
    "Lua",
@@ -128,15 +128,19 @@
    {
     "c": 1,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 25
  },
  "pins": [
